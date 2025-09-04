@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+    <title>Resources - Premium Technology Solutions</title>
+    <meta name="description" content="Access valuable resources and insights on solar energy solutions for construction projects.">
+    <meta property="og:title" content="Resources - Premium Technology Solutions">
+    <meta property="og:description" content="Access valuable resources and insights on solar energy solutions for construction projects">
+    <meta property="og:url" content="http://davoneergygroup.com/resources.html">
+    <link rel="canonical" href="http://davoneergygroup.com/resources.html">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0057b8;
+            --secondary-blue: #003d82;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+            --text-gray: #666666;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark-gray);
+            overflow-x: hidden;
+        }
+        
+        /* Header Styles */
+        .top-header {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 8px 0;
+            font-size: 14px;
+        }
+        
+        .top-header a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+        
+        .main-header {
+            padding: 10px 0;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo {
+            font-weight: 700;
+            font-size: 28px;
+            line-height: 1.2;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .logo-line1 {
+            color: var(--primary-blue);
+            display: block;
+            font-size: 32px;
+        }
+        
+        .logo-line2 {
+            color: var(--dark-gray);
+            display: block;
+            font-size: 20px;
+            text-align: right;
+        }
+        
+        .navbar-nav .nav-link {
+            color: var(--dark-gray);
+            font-weight: 500;
+            margin: 0 10px;
+            position: relative;
+            padding: 5px 0;
+        }
+        
+        .navbar-nav .nav-link:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-blue);
+            transition: width 0.3s ease;
+        }
+        
+        .navbar-nav .nav-link:hover:after,
+        .navbar-nav .nav-link.active:after {
+            width: 100%;
+        }
+        
+        /* Updated Logo Styles */
+        .logo-container {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+        
+        .logo-img {
+            height: 70px;
+            width: auto;
+            transition: all 0.3s ease;
+        }
+        
+        .logo-text {
+            display: none;
+        }
+        
+        .navbar-brand {
+            padding: 0;
+            margin-right: 15px;
+        }
+        
+        /* Hero Section with Background Image */
+        .hero-section {
+            padding: 150px 0 100px;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/images/page-header.jpg') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-section h1 {
+            font-weight: 700;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .hero-section p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .breadcrumb {
+            justify-content: center;
+            background: transparent;
+            margin-bottom: 0;
+        }
+        
+        .breadcrumb-item a {
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+        
+        .breadcrumb-item.active {
+            color: white;
+        }
+        
+        /* Resources Content Section */
+        .resources-content-section {
+            padding: 80px 0;
+        }
+        
+        .resource-slide {
+            margin-bottom: 60px;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+        
+        .resource-header {
+            padding: 40px 40px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .resource-category {
+            color: var(--primary-blue);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        .resource-title {
+            font-weight: 700;
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+        }
+        
+        .resource-subtitle {
+            color: var(--text-gray);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .resource-body {
+            padding: 30px 40px;
+        }
+        
+        .resource-body p {
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-blue);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--secondary-blue);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Companies Section Styles */
+        .companies-section {
+            padding: 80px 0;
+            background-color: var(--light-gray);
+            position: relative;
+        }
+        
+        .companies-slider {
+            position: relative;
+            padding: 20px 0;
+        }
+        
+        .companies-track {
+            display: flex;
+            animation: scroll 30s linear infinite;
+            width: calc(250px * 10);
+        }
+        
+        .company-slide {
+            height: 120px;
+            width: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .company-slide:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .company-logo {
+            max-width: 180px;
+            max-height: 80px;
+            object-fit: contain;
+            padding: 15px;
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s ease;
+        }
+        
+        .company-slide:hover .company-logo {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+        
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(calc(-250px * 5));
+            }
+        }
+        
+        .companies-slider::before,
+        .companies-slider::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            width: 100px;
+            height: 100%;
+            z-index: 2;
+        }
+        
+        .companies-slider::before {
+            left: 0;
+            background: linear-gradient(to right, var(--light-gray) 0%, transparent 100%);
+        }
+        
+        .companies-slider::after {
+            right: 0;
+            background: linear-gradient(to left, var(--light-gray) 0%, transparent 100%);
+        }
+        
+        .section-title {
+            margin-bottom: 50px;
+            position: relative;
+            text-align: center;
+        }
+        
+        .section-title span {
+            color: var(--primary-blue);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .section-title h2 {
+            font-weight: 700;
+            color: var(--dark-gray);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-blue);
+        }
+        
+        /* Footer */
+        .footer {
+            background-color: #1a1a1a;
+            color: #ccc;
+            padding: 80px 0 0;
+        }
+        
+        .footer-title {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--primary-blue);
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .contact-info {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .contact-info li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .contact-info i {
+            color: var(--primary-blue);
+            margin-right: 10px;
+            margin-top: 5px;
+        }
+        
+        .social-icons a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            background-color: #333;
+            color: white;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            background-color: #111;
+            padding: 20px 0;
+            margin-top: 60px;
+            text-align: center;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 991px) {
+            .navbar-nav {
+                padding: 10px 0;
+            }
+            
+            .logo-line1 {
+                font-size: 28px;
+            }
+            
+            .logo-line2 {
+                font-size: 16px;
+            }
+            
+            .hero-section {
+                padding: 120px 0 80px;
+            }
+            
+            .hero-section h1 {
+                font-size: 36px;
+            }
+            
+            .logo-img {
+                height: 60px;
+            }
+            
+            .resource-header,
+            .resource-body {
+                padding: 25px;
+            }
+        }
+        
+        @media (max-width: 767px) {
+            .hero-section {
+                padding: 100px 0 60px;
+            }
+            
+            .hero-section h1 {
+                font-size: 32px;
+            }
+            
+            .hero-section p {
+                font-size: 18px;
+            }
+            
+            .logo-img {
+                height: 50px;
+            }
+            
+            .companies-track {
+                animation: scroll 20s linear infinite;
+            }
+            
+            .company-slide {
+                width: 200px;
+                height: 100px;
+            }
+            
+            .company-logo {
+                max-width: 150px;
+                max-height: 60px;
+            }
+            
+            .resource-header,
+            .resource-body {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Header -->
+   
+
+    <!-- Main Header with Updated Logo -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">
+                        <div class="logo-container">
+                            <img src="assets/images/logo.png" alt="Davon Energy Group" class="mx-1 w-sm-75" style="margin: -55px; width: 150px;">
+                        </div>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="resources.html">Resources</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="project.html">Portfolio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="team.html">Our Team</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-primary ms-3" href="contactus.html">Get in Touch</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Background Image -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Resources</h1>
+                <p>Access valuable resources and insights on solar energy solutions</p>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Resources</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Content Section -->
+    <section class="resources-content-section">
+        <div class="container">
+            <!-- Resource 1: Solar Power Panel -->
+            <div class="resource-slide">
+                <div class="resource-header">
+                    <div class="resource-category">SOLAR POWER PANEL</div>
+                    <h2 class="resource-title">Solar Power Panels</h2>
+                    <div class="resource-subtitle">Harnessing the power of the sun for a sustainable future</div>
+                </div>
+                <div class="resource-body">
+                    <p>As the acceptance of solar power grows around the world, the awareness of its benefits also continues to grow. At the same time, there is also a lot of misconception and miscommunication about solar power. Our articles are an attempt to share valuable information about solar power and its merits.</p>
+                    <p>Solar panels work by converting sunlight into electricity through the photovoltaic effect. This clean, renewable energy source can significantly reduce your carbon footprint while providing reliable power for your home or business.</p>
+                    <p>With advancements in technology, modern solar panels are more efficient and affordable than ever before, making them an excellent investment for both environmental and economic reasons.</p>
+                    <a href="project.html" class="btn btn-primary">View Projects <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+            
+            <!-- Resource 2: LED vs CFL Light Bulbs -->
+            <div class="resource-slide">
+                <div class="resource-header">
+                    <div class="resource-category">LED vs CFL LIGHT BULBS</div>
+                    <h2 class="resource-title">LED vs CFL Light Bulbs</h2>
+                    <div class="resource-subtitle">The future of lighting</div>
+                </div>
+                <div class="resource-body">
+                    <p>Homeowners today are shifting towards more cost efficient and eco-friendly solutions for managing energy consumption in their homes. Proper lighting improves the appearance and safety of a home both inside and out, yet it can also account for nearly 25% of a home's electricity.</p>
+                    <p>Most people don't realize that the standard incandescent bulbs they've been using for years are only 10% efficient; meaning only 10% of the electricity they use is transferred into light and the rest into heat!</p>
+                    <p>Fortunately, the push for a greener way of life has brought rise to two major alternative options for standard incandescent light bulbs: the compact fluorescent light bulb (CFL) and a light emitting diode light bulb (LED). Knowing what to look for and the difference between the two will help the average consumer save energy dollars each month.</p>
+                    <p>LED bulbs typically last longer and are more energy-efficient than CFLs, making them the preferred choice for most homeowners looking to reduce their energy consumption and environmental impact.</p>
+                    <a href="project.html" class="btn btn-primary">View Projects <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+            
+            <!-- Resource 3: Solar Window Blind -->
+            <div class="resource-slide">
+                <div class="resource-header">
+                    <div class="resource-category">SOLAR WINDOW BLIND</div>
+                    <h2 class="resource-title">Solar Power Window Blind</h2>
+                    <div class="resource-subtitle">Innovative technology for energy efficiency</div>
+                </div>
+                <div class="resource-body">
+                    <p>Window blinds block the harsh sun from entering a room. Solar panels harness the sun's rays to generate energy. With a new product from SOLITECH, those two functions are cleverly combined into solar-panel-window-blinds that the startup claims can reduce energy bills by 70 percent.</p>
+                    <p>Now, not every window on a home gets the same amount of sunlight, but these panel blinds are capable of generating 100 watts for every 10 square feet of window, roughly equivalent to powering three MacBooks.</p>
+                    <p>The blinds can be installed on either the inside or outside of the home (though indoor installation cuts the power-generation capability in half), and the installation process is supposed to be easy enough for customers to do it themselves.</p>
+                    <p>The angle and positioning of the blinds is controlled through an app that also displays energy generation numbers. There's a setting for the blinds to automatically optimize their angle according to the sun. You can also integrate the controls with smart home hubs like Google Home, Echo, and Nest.</p>
+                    <a href="project.html" class="btn btn-primary">View Projects <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Companies Section -->
+    <section class="companies-section">
+        <div class="container">
+            <div class="section-title">
+                <span>Our Partners</span>
+                <h2>Group of Companies</h2>
+            </div>
+            
+            <div class="companies-slider">
+                <div class="companies-track">
+                    <!-- Company 1 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-1.png" alt="SolarTech" class="company-logo">
+                    </div>
+                    <!-- Company 2 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-2.png" alt="GreenEnergy" class="company-logo">
+                    </div>
+                    <!-- Company 3 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-3.png" alt="SunPower" class="company-logo">
+                    </div>
+                    <!-- Company 4 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-4.png" alt="EcoSolutions" class="company-logo">
+                    </div>
+                    <!-- Company 5 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-5.png" alt="RenewablePlus" class="company-logo">
+                    </div>
+                    <!-- Company 6 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-6.png" alt="CleanPower" class="company-logo">
+                    </div>
+                    <!-- Company 7 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-7.png" alt="SunWorks" class="company-logo">
+                    </div>
+                    <!-- Company 8 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-9.png" alt="EnergyPro" class="company-logo">
+                    </div>
+                    <!-- Company 9 -->
+                   <div class="company-slide">
+                        <img src="assets/images/c-1.png" alt="SolarTech" class="company-logo">
+                    </div>
+                    <!-- Company 2 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-2.png" alt="GreenEnergy" class="company-logo">
+                    </div>
+                    <!-- Company 3 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-3.png" alt="SunPower" class="company-logo">
+                    </div>
+                    <!-- Company 4 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-4.png" alt="EcoSolutions" class="company-logo">
+                    </div>
+                    <!-- Company 5 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-5.png" alt="RenewablePlus" class="company-logo">
+                    </div>
+                    <!-- Company 6 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-6.png" alt="CleanPower" class="company-logo">
+                    </div>
+                    <!-- Company 7 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-7.png" alt="SunWorks" class="company-logo">
+                    </div>
+                    <!-- Company 8 -->
+                    <div class="company-slide">
+                        <img src="assets/images/c-9.png" alt="EnergyPro" class="company-logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">About Us</h4>
+                    <p>Davon Energy Group is a leading provider of innovative renewable energy solutions, committed to delivering sustainable energy options.</p>
+                    
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <!-- <li><a href="#">Services</a></li> -->
+                        <li><a href="project.html">Portfolio</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="contactus.html">Contact</a></li>
+                    </ul>
+
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Headquarters</h4>
+                    <p>London, United Kingdom</p>
+                    <p>10 Pancras Rd, Kings Cross, London N1C 4AG</p>
+                    <span>Email: info@davonenergygroup.com</span>
+                    <!-- <span>Telephone: +44 7588 859352</span> -->
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Newsletter Signup</h4>
+                    <div class="subscribe-box">
+                        <div class="subscribe-form-wrap">
+                            <form class="subscribe-form">
+                                <input type="email" class="form-control" placeholder="Enter Your Email Address...">
+                                <button type="submit" class="btn btn-primary mt-2 w-100">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="container">
+                <p>&copy; 2025 Davon Energy Group. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
